@@ -36,4 +36,7 @@ Welcome to the HelloGitHub wiki!
 
 `git config --global --unset http.proxy`
 
+Reference : http://www.vogella.com/tutorials/Git/article.html
+
+`git status`
 
